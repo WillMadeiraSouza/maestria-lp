@@ -1,0 +1,1433 @@
+/* ============================================
+   MAESTRIA EMPRESARIAL — LANDING PAGE
+   Dark Premium: Navy (#1a2332) + Gold (#c8a24e)
+   Tipografia: Montserrat (títulos) + Inter (texto)
+   ============================================ */
+
+/* === RESET & BASE === */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #1a2332;
+  color: #e8e8e8;
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: #c8a24e;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #dbb95e;
+}
+
+/* === CONTAINER === */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* === TIPOGRAFIA === */
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.section-headline {
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-subheadline {
+  font-size: 1.15rem;
+  text-align: center;
+  color: #b0b8c4;
+  max-width: 800px;
+  margin: -20px auto 40px;
+  line-height: 1.7;
+}
+
+/* === SEÇÕES — ESPAÇAMENTO === */
+section {
+  padding: 80px 0;
+}
+
+section:nth-child(even) {
+  background-color: #1e2a3a;
+}
+
+/* === CTA BUTTON === */
+.cta-button {
+  display: inline-block;
+  background: linear-gradient(135deg, #c8a24e, #b08930);
+  color: #1a2332;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  padding: 18px 40px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(200, 162, 78, 0.3);
+  text-align: center;
+}
+
+.cta-button:hover {
+  background: linear-gradient(135deg, #dbb95e, #c8a24e);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 30px rgba(200, 162, 78, 0.45);
+}
+
+.cta-button:active {
+  transform: translateY(0);
+}
+
+.cta-button-secondary {
+  display: inline-block;
+  background: transparent;
+  color: #c8a24e;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 14px 30px;
+  border: 2px solid #c8a24e;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-button-secondary:hover {
+  background: rgba(200, 162, 78, 0.1);
+}
+
+/* ============================================
+   DOBRA 1 — HERO
+   ============================================ */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 0 80px;
+  background: linear-gradient(180deg, #0f1720 0%, #1a2332 60%, #1e2a3a 100%);
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(ellipse at center top, rgba(200, 162, 78, 0.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+}
+
+.pre-headline {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #c8a24e;
+  margin-bottom: 24px;
+}
+
+.headline {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  margin-bottom: 28px;
+  line-height: 1.2;
+}
+
+.subheadline {
+  font-size: 1.15rem;
+  color: #b0b8c4;
+  margin-bottom: 36px;
+  line-height: 1.8;
+}
+
+.event-details {
+  background: rgba(200, 162, 78, 0.08);
+  border: 1px solid rgba(200, 162, 78, 0.2);
+  border-radius: 12px;
+  padding: 24px 32px;
+  margin-bottom: 36px;
+  display: inline-block;
+  text-align: left;
+}
+
+.event-details p {
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
+
+.event-details p:last-child {
+  margin-bottom: 0;
+}
+
+.scarcity-text {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: #e8a24e;
+  font-weight: 500;
+}
+
+/* ============================================
+   DOBRA 2 — VÍDEO
+   ============================================ */
+.video-section .section-headline {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 30px;
+  padding-bottom: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(200, 162, 78, 0.15);
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.video-below-text {
+  text-align: center;
+  color: #b0b8c4;
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* ============================================
+   DOBRA 3 & 4 — DOR / AGITAÇÃO
+   ============================================ */
+.copy-block {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.copy-block p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: #d0d4da;
+}
+
+.copy-block p:last-child {
+  margin-bottom: 0;
+}
+
+.copy-block strong {
+  color: #ffffff;
+}
+
+.italic-quote {
+  font-style: italic;
+  color: #c8a24e !important;
+  font-size: 1.2rem !important;
+  padding-left: 20px;
+  border-left: 3px solid rgba(200, 162, 78, 0.4);
+}
+
+/* ============================================
+   DOBRA 6 — MAESTRIA
+   ============================================ */
+.maestria-logo-wrapper {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.maestria-logo {
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin: 40px 0;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.detail-item {
+  background: rgba(200, 162, 78, 0.06);
+  border: 1px solid rgba(200, 162, 78, 0.15);
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.detail-item span {
+  font-size: 1.3rem;
+}
+
+.maestria-section .cta-button {
+  display: block;
+  max-width: 400px;
+  margin: 40px auto 0;
+}
+
+/* ============================================
+   DOBRA 7 — EXPERIÊNCIA
+   ============================================ */
+.experience-cards {
+  display: grid;
+  gap: 24px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.experience-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(200, 162, 78, 0.15);
+  border-radius: 12px;
+  padding: 32px;
+  transition: border-color 0.3s ease;
+}
+
+.experience-card:hover {
+  border-color: rgba(200, 162, 78, 0.4);
+}
+
+.experience-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  color: #c8a24e;
+}
+
+.experience-card p {
+  color: #b0b8c4;
+  font-size: 1.05rem;
+}
+
+/* ============================================
+   DOBRA 8 — MÓDULOS
+   ============================================ */
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.module-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(200, 162, 78, 0.12);
+  border-radius: 12px;
+  padding: 28px;
+  transition: all 0.3s ease;
+}
+
+.module-card:hover {
+  border-color: rgba(200, 162, 78, 0.35);
+  transform: translateY(-2px);
+}
+
+.module-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: #c8a24e;
+}
+
+.module-card p {
+  color: #a0a8b4;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+/* ============================================
+   DOBRA 9 — ENTREGÁVEIS
+   ============================================ */
+.deliverables-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.deliverable-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(200, 162, 78, 0.12);
+  border-radius: 12px;
+  padding: 28px;
+  transition: border-color 0.3s ease;
+}
+
+.deliverable-card:hover {
+  border-color: rgba(200, 162, 78, 0.35);
+}
+
+.deliverable-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.deliverable-card p {
+  color: #a0a8b4;
+  font-size: 0.95rem;
+}
+
+.deliverables-section .cta-button {
+  display: block;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   DOBRA 10 — QUALIFICAÇÃO
+   ============================================ */
+.qualification-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.qualification-no h3 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #e05555;
+}
+
+.qual-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 1.02rem;
+  color: #c0c8d4;
+}
+
+.qual-item.yes {
+  color: #d0d8e0;
+}
+
+.qual-item.no {
+  color: #b0a0a0;
+}
+
+.qual-icon {
+  flex-shrink: 0;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .qualification-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+/* ============================================
+   DOBRA 11 — AUTORIDADE
+   ============================================ */
+.authority-content {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 50px;
+  align-items: start;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.authority-image img {
+  border-radius: 12px;
+  border: 2px solid rgba(200, 162, 78, 0.25);
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  background: #2a3444;
+}
+
+.authority-text .section-headline {
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.authority-text p {
+  color: #b0b8c4;
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+}
+
+.authority-stats {
+  margin: 24px 0;
+}
+
+.authority-stats h3 {
+  font-size: 1.1rem;
+  color: #c8a24e;
+  margin-bottom: 12px;
+}
+
+.authority-stats ul {
+  list-style: none;
+  padding: 0;
+}
+
+.authority-stats li {
+  padding: 6px 0;
+  padding-left: 20px;
+  position: relative;
+  color: #c0c8d4;
+  font-size: 1rem;
+}
+
+.authority-stats li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #c8a24e;
+}
+
+.authority-story h3 {
+  font-size: 1.1rem;
+  color: #c8a24e;
+  margin-bottom: 12px;
+}
+
+.authority-story p {
+  color: #b0b8c4;
+}
+
+.pedro-quote {
+  border-left: 4px solid #c8a24e;
+  padding: 20px 24px;
+  margin-top: 28px;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: #e0d8c8;
+  background: rgba(200, 162, 78, 0.06);
+  border-radius: 0 8px 8px 0;
+}
+
+@media (max-width: 768px) {
+  .authority-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .authority-image img {
+    max-width: 250px;
+    margin: 0 auto;
+  }
+  .authority-text .section-headline {
+    text-align: center;
+  }
+}
+
+/* ============================================
+   DOBRA 12 — DEPOIMENTOS
+   ============================================ */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(200, 162, 78, 0.12);
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.testimonial-card blockquote {
+  border: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.testimonial-card blockquote p {
+  color: #b0b8c4;
+  font-size: 1rem;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #c8a24e;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.testimonial-photo-placeholder {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(200, 162, 78, 0.15);
+  border: 2px solid rgba(200, 162, 78, 0.3);
+  flex-shrink: 0;
+}
+
+.video-testimonials {
+  max-width: 750px;
+  margin: 0 auto 48px;
+}
+
+.video-testimonials h3 {
+  font-size: 1.2rem;
+  color: #c8a24e;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.video-testimonial {
+  margin-bottom: 24px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+  border-left: 3px solid rgba(200, 162, 78, 0.3);
+}
+
+.video-testimonial blockquote {
+  font-style: italic;
+  color: #c0c8d4;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  border: none;
+  padding: 0;
+}
+
+.video-testimonial cite {
+  color: #c8a24e;
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.pedro-highlight-quote {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 32px;
+  background: rgba(200, 162, 78, 0.06);
+  border: 1px solid rgba(200, 162, 78, 0.2);
+  border-radius: 12px;
+}
+
+.pedro-highlight-quote blockquote {
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #e0d8c8;
+  margin-bottom: 12px;
+  border: none;
+  padding: 0;
+}
+
+.pedro-highlight-quote cite {
+  color: #c8a24e;
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ============================================
+   DOBRA 13 — GALERIA
+   ============================================ */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid rgba(200, 162, 78, 0.12);
+  transition: all 0.3s ease;
+  aspect-ratio: 4/3;
+  background: #2a3444;
+}
+
+.gallery-item:hover {
+  border-color: rgba(200, 162, 78, 0.4);
+  transform: scale(1.02);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+  font-size: 0.85rem;
+  color: #e0e0e0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .gallery-caption {
+  opacity: 1;
+}
+
+/* LIGHTBOX */
+.lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 10000;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox-img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 8px;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 2.5rem;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 10001;
+  transition: color 0.3s;
+}
+
+.lightbox-close:hover {
+  color: #c8a24e;
+}
+
+.lightbox-prev,
+.lightbox-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  color: #fff;
+  background: rgba(200, 162, 78, 0.2);
+  border: none;
+  cursor: pointer;
+  padding: 16px 20px;
+  border-radius: 8px;
+  transition: background 0.3s;
+  z-index: 10001;
+}
+
+.lightbox-prev:hover,
+.lightbox-next:hover {
+  background: rgba(200, 162, 78, 0.4);
+}
+
+.lightbox-prev {
+  left: 20px;
+}
+
+.lightbox-next {
+  right: 20px;
+}
+
+/* ============================================
+   DOBRA 14 — PREÇO
+   ============================================ */
+.pricing-copy {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.pricing-copy p {
+  text-align: center;
+}
+
+.anchor-text {
+  text-align: center;
+  color: #a0a8b4;
+  font-size: 1rem;
+  max-width: 750px;
+  margin: 0 auto 48px;
+}
+
+.pricing-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  max-width: 800px;
+  margin: 0 auto 36px;
+}
+
+.pricing-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 2px solid rgba(200, 162, 78, 0.15);
+  border-radius: 16px;
+  padding: 36px 28px;
+  text-align: center;
+  position: relative;
+  transition: border-color 0.3s ease;
+}
+
+.pricing-card:hover {
+  border-color: rgba(200, 162, 78, 0.4);
+}
+
+.pricing-card.featured {
+  border-color: #c8a24e;
+  background: rgba(200, 162, 78, 0.06);
+}
+
+.pricing-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #c8a24e, #b08930);
+  color: #1a2332;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 6px 20px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.pricing-label {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.pricing-subtitle {
+  color: #b0b8c4;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.pricing-installment {
+  font-size: 1.1rem;
+  color: #d0d4da;
+  margin-bottom: 4px;
+}
+
+.pricing-installment strong {
+  font-size: 1.8rem;
+  color: #c8a24e;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.pricing-full {
+  font-size: 1rem;
+  color: #a0a8b4;
+  margin-bottom: 20px;
+}
+
+.pricing-full strong {
+  color: #d0d4da;
+}
+
+.pricing-includes {
+  font-size: 0.88rem;
+  color: #8890a0;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.pricing-card .cta-button {
+  width: 100%;
+  font-size: 0.85rem;
+  padding: 16px 20px;
+}
+
+.popcorn-text {
+  text-align: center;
+  color: #c8a24e;
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto 32px;
+}
+
+.guarantee-box {
+  background: rgba(200, 162, 78, 0.06);
+  border: 1px solid rgba(200, 162, 78, 0.2);
+  border-radius: 12px;
+  padding: 24px 32px;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 24px;
+}
+
+.guarantee-box p {
+  color: #d0d4da;
+  font-size: 1rem;
+}
+
+.payment-methods {
+  text-align: center;
+  color: #8890a0;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+  .pricing-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   DOBRA 15 — FAQ
+   ============================================ */
+.faq-accordion {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border: 1px solid rgba(200, 162, 78, 0.12);
+  border-radius: 10px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.faq-item:hover {
+  border-color: rgba(200, 162, 78, 0.3);
+}
+
+.faq-question {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.02);
+  border: none;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #e0e4ea;
+  text-align: left;
+  transition: background 0.3s ease;
+  gap: 16px;
+}
+
+.faq-question:hover {
+  background: rgba(200, 162, 78, 0.05);
+}
+
+.faq-question[aria-expanded="true"] {
+  background: rgba(200, 162, 78, 0.06);
+}
+
+.faq-icon {
+  font-size: 1.4rem;
+  color: #c8a24e;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+  font-weight: 300;
+}
+
+.faq-question[aria-expanded="true"] .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  padding: 0 24px 20px;
+  animation: fadeIn 0.3s ease;
+}
+
+.faq-answer p {
+  color: #a0a8b4;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================
+   DOBRA 16 — CTA FINAL
+   ============================================ */
+.final-cta-section {
+  text-align: center;
+  padding: 80px 0 100px;
+  background: linear-gradient(180deg, #1e2a3a 0%, #0f1720 100%);
+}
+
+.final-cta-section .copy-block {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.final-cta-section .copy-block p {
+  text-align: center;
+}
+
+.final-pricing {
+  margin-bottom: 40px;
+}
+
+.final-pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 500px;
+  margin: 0 auto 24px;
+}
+
+.final-price-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(200, 162, 78, 0.15);
+  border-radius: 12px;
+  padding: 24px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.final-price-box.featured {
+  border-color: #c8a24e;
+  background: rgba(200, 162, 78, 0.06);
+}
+
+.final-badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-size: 1.4rem;
+}
+
+.final-price-box h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.final-installment {
+  font-size: 1.1rem;
+  color: #c8a24e;
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.final-full {
+  font-size: 0.9rem;
+  color: #8890a0;
+}
+
+.final-event-info {
+  color: #b0b8c4;
+  font-size: 1rem;
+}
+
+.final-event-info p {
+  margin-bottom: 4px;
+}
+
+.cta-final {
+  font-size: 1.1rem;
+  padding: 22px 50px;
+  margin-bottom: 32px;
+}
+
+.scarcity-block {
+  margin-bottom: 48px;
+}
+
+.scarcity-block p {
+  color: #e8a24e;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.signature {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(200, 162, 78, 0.15);
+}
+
+.signature-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.3rem;
+  color: #c8a24e;
+  margin-bottom: 4px;
+}
+
+.signature-title {
+  color: #8890a0;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.signature-tagline {
+  color: #c8a24e;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* ============================================
+   MODAL
+   ============================================ */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(4px);
+}
+
+.modal-content {
+  position: relative;
+  background: #1e2a3a;
+  border: 1px solid rgba(200, 162, 78, 0.25);
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 480px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  font-size: 1.8rem;
+  color: #8890a0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s;
+  line-height: 1;
+}
+
+.modal-close:hover {
+  color: #ffffff;
+}
+
+#modal-title {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+  color: #c8a24e;
+}
+
+.modal-subtitle {
+  color: #a0a8b4;
+  font-size: 0.95rem;
+  margin-bottom: 28px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #d0d4da;
+  margin-bottom: 8px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"] {
+  width: 100%;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(200, 162, 78, 0.2);
+  border-radius: 8px;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #c8a24e;
+  box-shadow: 0 0 0 3px rgba(200, 162, 78, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #6a7080;
+}
+
+.form-group input.error {
+  border-color: #e05555;
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.form-checkbox label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: #a0a8b4;
+  line-height: 1.5;
+}
+
+.form-checkbox input[type="checkbox"] {
+  margin-top: 3px;
+  flex-shrink: 0;
+  accent-color: #c8a24e;
+  width: 18px;
+  height: 18px;
+}
+
+.form-error {
+  display: block;
+  font-size: 0.82rem;
+  color: #e05555;
+  margin-top: 4px;
+  min-height: 0;
+}
+
+.form-submit {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.form-error-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: rgba(224, 85, 85, 0.08);
+  border: 1px solid rgba(224, 85, 85, 0.25);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.form-error-box p {
+  color: #e8a0a0;
+  margin-bottom: 16px;
+}
+
+.error-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.error-actions .cta-button {
+  font-size: 0.85rem;
+  padding: 12px 24px;
+}
+
+.error-actions .cta-button-secondary {
+  font-size: 0.85rem;
+  padding: 12px 24px;
+}
+
+/* ============================================
+   STICKY CTA MOBILE
+   ============================================ */
+.sticky-cta {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, transparent, #0f1720 30%);
+  padding: 16px 20px 20px;
+  z-index: 999;
+  text-align: center;
+}
+
+.sticky-cta .cta-button {
+  width: 100%;
+  max-width: 400px;
+  font-size: 0.9rem;
+  padding: 16px 24px;
+}
+
+/* Show sticky only on mobile */
+@media (min-width: 769px) {
+  .sticky-cta {
+    display: none !important;
+  }
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  section {
+    padding: 60px 0;
+  }
+
+  .section-headline {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+
+  .headline {
+    font-size: 1.6rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 80px 0 60px;
+  }
+
+  .event-details {
+    padding: 20px;
+    text-align: left;
+  }
+
+  .modules-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deliverables-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .final-pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 280px;
+  }
+
+  .modal-content {
+    padding: 28px 20px;
+    margin: 16px;
+  }
+
+  .lightbox-prev,
+  .lightbox-next {
+    padding: 12px 14px;
+    font-size: 1.5rem;
+  }
+
+  /* Add bottom padding for sticky CTA */
+  .final-cta-section {
+    padding-bottom: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .headline {
+    font-size: 1.4rem;
+  }
+
+  .section-headline {
+    font-size: 1.3rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
